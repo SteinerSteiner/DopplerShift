@@ -36,6 +36,14 @@ required_map = "MetaStation.dmm"
 coordinates = [12, 155, 1]
 trait_name = "Station"
 
+# Metastation Consulate
+[templates.metastation_consulate]
+map_files = ["metastation_consulate.dmm"]
+directory = "_maps/doppler/automapper/templates/metastation/"
+required_map = "MetaStation.dmm"
+coordinates = [87, 135, 1]
+trait_name = "Station"
+
 # DELTASTATION MAP EDITS
 # Deltastation Cryo
 [templates.deltastation_cryo]
@@ -51,6 +59,14 @@ map_files = ["deltastation_shipbreaking.dmm"]
 directory = "_maps/doppler/automapper/templates/deltastation/"
 required_map = "DeltaStation2.dmm"
 coordinates = [111, 14, 1]
+trait_name = "Station"
+
+# Deltastation Consulate
+[templates.deltastation_consulate]
+map_files = ["deltastation_consulate.dmm"]
+directory = "_maps/doppler/automapper/templates/deltastation/"
+required_map = "DeltaStation2.dmm"
+coordinates = [123, 143, 1]
 trait_name = "Station"
 
 # ICEBOX MAP EDITS
@@ -128,6 +144,14 @@ required_map = "tramstation.dmm"
 coordinates = [192, 53, 2]
 trait_name = "Station"
 
+# Tramstation Consulate
+[templates.tramstation_consulate]
+map_files = ["tramstation_consulate.dmm"]
+directory = "_maps/doppler/automapper/templates/tramstation/"
+required_map = "tramstation.dmm"
+coordinates = [44, 126, 1]
+trait_name = "Station"
+
 # NEBULASTATION MAP EDITS
 # Nebulastation Cryo
 [templates.nebulastation_cryo]
@@ -143,4 +167,12 @@ map_files = ["nebulastation_shipbreaking.dmm"]
 directory = "_maps/doppler/automapper/templates/nebulastation/"
 required_map = "NebulaStation.dmm"
 coordinates = [145, 181, 2]
+trait_name = "Station"
+
+# Nebulastation Consulate
+[templates.nebulastation_consulate]
+map_files = ["nebulastation_consulate.dmm"]
+directory = "_maps/doppler/automapper/templates/nebulastation/"
+required_map = "NebulaStation.dmm"
+coordinates = [193, 114, 1]
 trait_name = "Station"

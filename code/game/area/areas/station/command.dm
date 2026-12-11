@@ -36,6 +36,12 @@
 	icon_state = "command"
 	sound_environment = SOUND_AREA_SMALL_ENCLOSED
 
+/area/station/command/consulate
+	name = "\improper Consulate"
+	icon_state = "command"
+	sound_environment = SOUND_AREA_WOODFLOOR
+
+
 /*
 * Command Head Areas
 */

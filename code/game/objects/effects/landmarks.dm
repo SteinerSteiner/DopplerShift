@@ -294,6 +294,10 @@ INITIALIZE_IMMEDIATE(/obj/effect/landmark)
 	GLOB.nukeop_overwatch_start += loc
 	return INITIALIZE_HINT_QDEL
 
+///obj/effect/landmark/start/consular
+//	name = "Consular"
+//	icon_state = "Consular"
+
 // Must be immediate because players will
 // join before SSatom initializes everything.
 INITIALIZE_IMMEDIATE(/obj/effect/landmark/start/new_player)
