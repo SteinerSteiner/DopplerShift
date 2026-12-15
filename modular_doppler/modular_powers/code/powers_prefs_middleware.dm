@@ -570,6 +570,7 @@
 		"thaumaturgeicon.png" = 'modular_doppler/modular_powers/icons/ui/powers/thaumaturgeicon.png',
 		"enigmatisticon.png" = 'modular_doppler/modular_powers/icons/ui/powers/enigmatisticon.png',
 		"theologisticon.png" = 'modular_doppler/modular_powers/icons/ui/powers/theologisticon.png',
+		"vesselicon.png" = 'modular_doppler/modular_powers/icons/ui/powers/vesselicon.png',
 		"psykericon.png" = 'modular_doppler/modular_powers/icons/ui/powers/psykericon.png',
 		"cultivatoricon.png" = 'modular_doppler/modular_powers/icons/ui/powers/cultivatoricon.png',
 		"aberranticon.png" = 'modular_doppler/modular_powers/icons/ui/powers/aberranticon.png',
